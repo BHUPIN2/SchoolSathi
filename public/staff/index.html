@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>School office · School Saathi</title>
+  <link rel="stylesheet" href="/staff/office.css">
+  <script src="/staff/office.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar"><div class="bar-inner">
+    <a class="brand" href="/" aria-label="School Saathi parent portal">
+      <span class="brand-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5c4.2-.6 8.2.2 12.5 3 4.3-2.8 8.3-3.6 12.5-3v17c-4.6-.4-8.7.6-12.5 3-3.8-2.4-7.9-3.4-12.5-3z"/><path d="M16 10.5v17m-9-15.8c2.4.1 4.2.8 6.1 1.9m6 0a13.2 13.2 0 0 1 6.1-1.9"/></svg></span>
+      <span><b>School Saathi</b><small lang="ne">विद्यालय साथी</small></span>
+    </a>
+    <div class="bar-links"><a class="portal-link" href="/">Parent portal <span aria-hidden="true">↗</span></a><button id="logout" class="subtle" hidden>Sign out</button></div>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <section id="login-section" class="login card" hidden>
+      <p class="eyebrow">School office</p><h1>Staff sign in</h1>
+      <p class="support">Enter the school office password to manage student records.</p>
+      <form id="login-form">
+        <label for="password">Office password</label>
+        <input id="password" name="password" type="password" required autocomplete="current-password">
+        <p id="login-message" class="message" role="status" aria-live="polite"></p>
+        <button class="primary" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <section id="office" hidden>
+      <div class="heading"><p class="eyebrow">Staff workspace</p><h1>School office</h1></div>
+      <nav class="sections" aria-label="Office sections" id="sections">
+        <button type="button" data-page="fees" aria-current="page">Fees &amp; payments</button>
+        <button type="button" data-page="students">Students</button>
+        <button type="button" data-page="notices">Notices</button>
+        <button type="button" data-page="results">Results</button>
+      </nav>
+      <p id="office-message" class="message" role="status" aria-live="polite"></p>
+      <div id="workspace"></div>
+    </section>
+    <p id="loading" class="loading" role="status">Opening the school office…</p>
+    <noscript><p>Turn on JavaScript in your browser to use the school office.</p></noscript>
+  </main>
+</body>
+</html>
